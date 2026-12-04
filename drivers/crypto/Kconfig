@@ -38,18 +38,6 @@ config CRYPTO_DEV_PADLOCK_AES
 	  If unsure say M. The compiled module will be
 	  called padlock-aes.
 
-config CRYPTO_DEV_GEODE
-	tristate "Support for the Geode LX AES engine"
-	depends on X86_32 && PCI
-	select CRYPTO_ALGAPI
-	select CRYPTO_SKCIPHER
-	help
-	  Say 'Y' here to use the AMD Geode LX processor on-board AES
-	  engine for the CryptoAPI AES algorithm.
-
-	  To compile this driver as a module, choose M here: the module
-	  will be called geode-aes.
-
 config ZCRYPT
 	tristate "Support for s390 cryptographic adapters"
 	depends on S390

@@ -1178,7 +1178,6 @@ S:	Orphaned
 F:	arch/x86/platform/geode/
 F:	arch/x86/include/asm/geode.h
 F:	drivers/char/hw_random/geode-rng.c
-F:	drivers/crypto/geode*
 F:	drivers/video/fbdev/geode/
 
 AMD HALO BOX RGB LED DRIVER
